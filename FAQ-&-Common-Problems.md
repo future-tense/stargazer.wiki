@@ -1,5 +1,6 @@
 # Common Questions
-
+Q. How can I get assistance with Stellar Wallet?
+A. You have a few options.  Preferably, you'll file a request on the Issues tab of this project on Github first.  After that, you can try reaching out to 'KodiakFi' on https://stellar-public.slack.com, or ping me on Reddit (same name).
 
 # Common Problems (and solutions!)
 ### How do I get the last 21 lumen out of an account?
