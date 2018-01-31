@@ -10,3 +10,7 @@ Version 1.5.4 is upcoming and dynamically manages account reserve minimums, whic
 # Most Requested Features and Enhancements
 * ASCII export of secret key to clipboard
 * Merge accounts functionality
+
+
+### Misc Resources
+[Stellar.org Stargazer Wallet Tutorial](https://stellarorg.zendesk.com/hc/en-us/articles/115004066686-Stargazer-Wallet-Tutorial)
