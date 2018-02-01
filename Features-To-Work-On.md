@@ -5,3 +5,4 @@ Providing this will allow a user to obtain their secret key in order to perform 
 
 ## Minor Stuff
 * Application -> About Application [NOOPs](https://github.com/johansten/stargazer/blob/master/electron/index.js#L27)  (at least on Linux... - looks like 'orderFrontStandardAboutPanel' might be a MacOS-only feature so we probably need some "process.platform !== 'darwin'" logic added.)  
+* Package signing.  Let's improve the trustworthiness of code that's being distributed by signing release packages and publishing sha256sums.
