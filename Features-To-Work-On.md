@@ -1,5 +1,5 @@
 ## Major Stuff
-* Implement ASCII block export of encrypted and unencrypted keypair material as alternative display option wherever QR codes are presented. (#55)
+* Implement ASCII block export of encrypted and unencrypted keypair material as alternative display option wherever QR codes are presented. (https://github.com/johansten/stargazer/issues/55)
 
 
 ## Minor Stuff
