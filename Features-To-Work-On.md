@@ -1,5 +1,5 @@
 ## Major Stuff
-
+* Implement ASCII block export of encrypted and unencrypted keypair material as alternative display option wherever QR codes are presented. (#55)
 
 
 ## Minor Stuff
